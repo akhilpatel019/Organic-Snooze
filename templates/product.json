@@ -12,10 +12,6 @@
     "main": {
       "type": "main-product",
       "blocks": {
-        "judge_me_reviews_preview_badge_Lj3fTr": {
-          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {}
-        },
         "vendor": {
           "type": "text",
           "settings": {
@@ -49,17 +45,6 @@
             "margin_bottom_mobile": 0
           }
         },
-        "affirm_pay_over_time_messaging_product_block_qTyxJC": {
-          "type": "shopify://apps/affirm-pay-over-time-messaging/blocks/product-block/6dce54be-130d-4d13-9636-1e8f611b3071",
-          "settings": {
-            "logo_align": "left",
-            "font_size": 16,
-            "logo_color": "blue",
-            "logo_type": "logo",
-            "public_api_key": "",
-            "price_selector": ""
-          }
-        },
         "variant_picker": {
           "type": "variant_picker",
           "settings": {
@@ -71,16 +56,24 @@
             "show_size_guide": true,
             "size_guide_label": "Size Guide",
             "size_guide_popup_id": "",
+            "bedding_size_option_name": "Bedding Size",
+            "show_bedding_size_guide": false,
+            "bedding_size_guide_label": "See Size Guide",
+            "bedding_size_guide_popup_id": "",
+            "show_pillow_size_guide": false,
+            "pillow_size_guide_label": "Size Guide",
+            "pillow_size_guide_popup_id": "",
             "show_firmness_guide": true,
             "firmness_guide_label": "Firmness Guide",
             "firmness_popup_modal_id": "",
             "quantity_option_name": "Select Quantity",
+            "option_display_names": "",
             "picker_gap": 32,
             "picker_gap_mobile": 24,
             "option_position_order": "",
             "option_1_values_order": "",
             "option_2_values_order": "",
-            "margin_top": 0,
+            "margin_top": 32,
             "margin_bottom": 0,
             "margin_top_mobile": 0,
             "margin_bottom_mobile": 0
@@ -89,7 +82,7 @@
         "quantity_selector": {
           "type": "quantity_selector",
           "settings": {
-            "margin_top": 0,
+            "margin_top": 32,
             "margin_bottom": 0,
             "margin_top_mobile": 0,
             "margin_bottom_mobile": 0
@@ -130,11 +123,9 @@
         }
       },
       "block_order": [
-        "judge_me_reviews_preview_badge_Lj3fTr",
         "vendor",
         "title",
         "price",
-        "affirm_pay_over_time_messaging_product_block_qTyxJC",
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
@@ -211,20 +202,6 @@
     },
     "17888781602c66211e": {
       "type": "apps",
-      "blocks": {
-        "judge_me_reviews_review_widget_78n6YN": {
-          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {
-            "review_data": "sample_data",
-            "max_width": 1200,
-            "show_shop_reviews": false,
-            "empty_state": "empty_widget"
-          }
-        }
-      },
-      "block_order": [
-        "judge_me_reviews_review_widget_78n6YN"
-      ],
       "settings": {
         "include_margins": true
       }
